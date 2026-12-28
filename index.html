@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ff4d00">
+  <title>GID Tienda · Tecnología</title>
+  <link rel="stylesheet" href="css/estilos.css?v=20261014">
+</head>
+<body>
+  <p class="top">Tecnología para el día a día · Córdoba · Celulares, relojes, audio y trípodes</p>
+  <header class="cabecera">
+    <div class="bar">
+      <a class="logo" href="#inicio">GID<span>tienda</span></a>
+      <form class="busca" id="busca" role="search">
+        <label class="solo" for="q">Buscar</label>
+        <input id="q" type="search" placeholder="Celulares, smartwatch, trípodes..." autocomplete="off">
+        <button type="submit">Buscar</button>
+      </form>
+    </div>
+    <nav class="cats" aria-label="Categorías">
+      <button class="cat is-on" type="button" data-cat="todo">Todo</button>
+      <button class="cat" type="button" data-cat="cel">Celulares</button>
+      <button class="cat" type="button" data-cat="watch">Smartwatch</button>
+      <button class="cat" type="button" data-cat="trip">Trípodes</button>
+      <button class="cat" type="button" data-cat="audio">Audio</button>
+      <button class="cat" type="button" data-cat="acc">Accesorios</button>
+    </nav>
+  </header>
+
+  <main class="wrap" id="inicio">
+    <section class="banner">
+      <a class="banner-main" href="#rejilla" style="background-image:url('img/cel-02.jpg')">
+        <div>
+          <p>Temporada tech</p>
+          <h1>Celulares y smartwatch listos para salir</h1>
+          <span>Ver piezas</span>
+        </div>
+      </a>
+      <div class="banner-side">
+        <a class="mini" href="#rejilla" style="background-image:url('img/trip-05.jpg')">Trípodes y estabilizadores</a>
+        <a class="mini" href="#rejilla" style="background-image:url('img/audio-01.jpg')">Audio para el camino</a>
+      </div>
+    </section>
+
+    <section class="bloque">
+      <h2>Productos</h2>
+      <div class="rejilla" id="rejilla">
+        <button class="card" type="button" data-cat="cel" data-nombre="Celular Nova Negro" data-precio="S/ 1 299" data-foto="img/cel-01.jpg" data-texto="Pantalla amplia y cuerpo delgado. Para foto, redes y el día completo."><span class="card-foto"><img src="img/cel-01.jpg" alt="Celular negro"><b class="dto">-20%</b></span><span class="card-cuerpo"><span class="card-nombre">Celular Nova Negro</span><span class="precio">S/ 1 299 <s class="antes">S/ 1 629</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="cel" data-nombre="Celular Mano Libre" data-precio="S/ 1 499" data-foto="img/cel-02.jpg" data-texto="El que se lleva en la mano todo el día. Cámara clara y buen agarre."><span class="card-foto"><img src="img/cel-02.jpg" alt="Celular en la mano"><b class="dto">-15%</b></span><span class="card-cuerpo"><span class="card-nombre">Celular Mano Libre</span><span class="precio">S/ 1 499 <s class="antes">S/ 1 759</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="cel" data-nombre="Celular Doble Vista" data-precio="S/ 999" data-foto="img/cel-03.jpg" data-texto="Dos equipos para comparar tamaño, color y cámara antes de elegir."><span class="card-foto"><img src="img/cel-03.jpg" alt="Dos celulares sobre la mesa"><b class="dto">-18%</b></span><span class="card-cuerpo"><span class="card-nombre">Celular Doble Vista</span><span class="precio">S/ 999 <s class="antes">S/ 1 219</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="cel" data-nombre="Celular Frente Claro" data-precio="S/ 1 149" data-foto="img/cel-04.jpg" data-texto="Frente limpio, bordes cortos y brillo parejo en la calle."><span class="card-foto"><img src="img/cel-04.jpg" alt="Frente de un celular"><b class="dto">-10%</b></span><span class="card-cuerpo"><span class="card-nombre">Celular Frente Claro</span><span class="precio">S/ 1 149 <s class="antes">S/ 1 279</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="cel" data-nombre="Celular Curve" data-precio="S/ 1 899" data-foto="img/cel-05.jpg" data-texto="Línea curva y acabado oscuro. Para quien quiere un teléfono de salida."><span class="card-foto"><img src="img/cel-05.jpg" alt="Celular de perfil curvo"><b class="dto">-12%</b></span><span class="card-cuerpo"><span class="card-nombre">Celular Curve</span><span class="precio">S/ 1 899 <s class="antes">S/ 2 159</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="cel" data-nombre="Celular Verde" data-precio="S/ 1 099" data-foto="img/cel-06.jpg" data-texto="Color que se nota y cámara lista para el día."><span class="card-foto"><img src="img/cel-06.jpg" alt="Celular color verde"><b class="dto">-22%</b></span><span class="card-cuerpo"><span class="card-nombre">Celular Verde</span><span class="precio">S/ 1 099 <s class="antes">S/ 1 409</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+
+        <button class="card" type="button" data-cat="watch" data-nombre="Smartwatch Pulso" data-precio="S/ 459" data-foto="img/watch-01.jpg" data-texto="Pantalla en la muñeca para pasos, avisos y la hora."><span class="card-foto"><img src="img/watch-01.jpg" alt="Smartwatch en la muñeca"><b class="dto">-25%</b></span><span class="card-cuerpo"><span class="card-nombre">Smartwatch Pulso</span><span class="precio">S/ 459 <s class="antes">S/ 612</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="watch" data-nombre="Reloj Minimal" data-precio="S/ 289" data-foto="img/watch-02.jpg" data-texto="Caja simple y correa clara. Se ve bien con ropa de diario."><span class="card-foto"><img src="img/watch-02.jpg" alt="Reloj de pulsera claro"><b class="dto">-15%</b></span><span class="card-cuerpo"><span class="card-nombre">Reloj Minimal</span><span class="precio">S/ 289 <s class="antes">S/ 340</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="watch" data-nombre="Smartwatch Día" data-precio="S/ 529" data-foto="img/watch-03.jpg" data-texto="Para entrenar y para la oficina. Correa cómoda y esfera clara."><span class="card-foto"><img src="img/watch-03.jpg" alt="Reloj inteligente"><b class="dto">-18%</b></span><span class="card-cuerpo"><span class="card-nombre">Smartwatch Día</span><span class="precio">S/ 529 <s class="antes">S/ 645</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="watch" data-nombre="Smartwatch Sport" data-precio="S/ 399" data-foto="img/watch-04.jpg" data-texto="Ligero, para correr y caminar sin sacar el celular."><span class="card-foto"><img src="img/watch-04.jpg" alt="Smartwatch deportivo"><b class="dto">-30%</b></span><span class="card-cuerpo"><span class="card-nombre">Smartwatch Sport</span><span class="precio">S/ 399 <s class="antes">S/ 570</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="watch" data-nombre="Smartwatch Negro" data-precio="S/ 649" data-foto="img/watch-05.jpg" data-texto="Caja oscura y pantalla grande. El reloj de la vitrina."><span class="card-foto"><img src="img/watch-05.jpg" alt="Smartwatch negro"><b class="dto">-14%</b></span><span class="card-cuerpo"><span class="card-nombre">Smartwatch Negro</span><span class="precio">S/ 649 <s class="antes">S/ 755</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="watch" data-nombre="Reloj Acero" data-precio="S/ 359" data-foto="img/watch-06.jpg" data-texto="Metal y esfera redonda. Un reloj que también entra en la colección tech."><span class="card-foto"><img src="img/watch-06.jpg" alt="Reloj de acero"><b class="dto">-16%</b></span><span class="card-cuerpo"><span class="card-nombre">Reloj Acero</span><span class="precio">S/ 359 <s class="antes">S/ 427</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+
+        <button class="card" type="button" data-cat="trip" data-nombre="Cámara de Estudio" data-precio="S/ 2 490" data-foto="img/trip-01.jpg" data-texto="Para foto de producto y video corto, con trípode al lado."><span class="card-foto"><img src="img/trip-01.jpg" alt="Cámara fotográfica"><b class="dto">-10%</b></span><span class="card-cuerpo"><span class="card-nombre">Cámara de Estudio</span><span class="precio">S/ 2 490 <s class="antes">S/ 2 760</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="trip" data-nombre="Lente Claro" data-precio="S/ 890" data-foto="img/trip-02.jpg" data-texto="Lente para acercar el detalle sin mover el trípode."><span class="card-foto"><img src="img/trip-02.jpg" alt="Lente de cámara"><b class="dto">-12%</b></span><span class="card-cuerpo"><span class="card-nombre">Lente Claro</span><span class="precio">S/ 890 <s class="antes">S/ 1 010</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="trip" data-nombre="Set de Trípode" data-precio="S/ 189" data-foto="img/trip-03.jpg" data-texto="Patas firmes para celular o cámara liviana."><span class="card-foto"><img src="img/trip-03.jpg" alt="Trípode"><b class="dto">-28%</b></span><span class="card-cuerpo"><span class="card-nombre">Set de Trípode</span><span class="precio">S/ 189 <s class="antes">S/ 262</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="trip" data-nombre="Kit de Viaje" data-precio="S/ 340" data-foto="img/trip-04.jpg" data-texto="Para salir a grabar sin que la toma se mueva."><span class="card-foto"><img src="img/trip-04.jpg" alt="Equipo de foto de viaje"><b class="dto">-20%</b></span><span class="card-cuerpo"><span class="card-nombre">Kit de Viaje</span><span class="precio">S/ 340 <s class="antes">S/ 425</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="trip" data-nombre="Trípode de Calle" data-precio="S/ 220" data-foto="img/trip-05.jpg" data-texto="El clásico de tres patas para foto parada y video."><span class="card-foto"><img src="img/trip-05.jpg" alt="Trípode con cámara"><b class="dto">-24%</b></span><span class="card-cuerpo"><span class="card-nombre">Trípode de Calle</span><span class="precio">S/ 220 <s class="antes">S/ 289</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="trip" data-nombre="Estabilizador de Teléfono" data-precio="S/ 310" data-foto="img/trip-06.jpg" data-texto="Sujeta el celular y suaviza el video al caminar."><span class="card-foto"><img src="img/trip-06.jpg" alt="Estabilizador para teléfono"><b class="dto">-19%</b></span><span class="card-cuerpo"><span class="card-nombre">Estabilizador de Teléfono</span><span class="precio">S/ 310 <s class="antes">S/ 383</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+
+        <button class="card" type="button" data-cat="audio" data-nombre="Audífonos Naranja" data-precio="S/ 199" data-foto="img/audio-01.jpg" data-texto="Diadema cómoda para música y llamadas."><span class="card-foto"><img src="img/audio-01.jpg" alt="Audífonos"><b class="dto">-35%</b></span><span class="card-cuerpo"><span class="card-nombre">Audífonos Naranja</span><span class="precio">S/ 199 <s class="antes">S/ 306</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="audio" data-nombre="Audífonos Casa" data-precio="S/ 249" data-foto="img/audio-02.jpg" data-texto="Para escritorio y estudio corto. Sonido cerrado."><span class="card-foto"><img src="img/audio-02.jpg" alt="Audífonos de diadema"><b class="dto">-20%</b></span><span class="card-cuerpo"><span class="card-nombre">Audífonos Casa</span><span class="precio">S/ 249 <s class="antes">S/ 311</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="audio" data-nombre="Earbuds Mini" data-precio="S/ 159" data-foto="img/audio-03.jpg" data-texto="Pequeños, para el bolsillo y el gym."><span class="card-foto"><img src="img/audio-03.jpg" alt="Audífonos pequeños"><b class="dto">-27%</b></span><span class="card-cuerpo"><span class="card-nombre">Earbuds Mini</span><span class="precio">S/ 159 <s class="antes">S/ 218</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="audio" data-nombre="Parlante Mesa" data-precio="S/ 279" data-foto="img/audio-04.jpg" data-texto="Parlante para la sala o el local. Se oye sin auriculares."><span class="card-foto"><img src="img/audio-04.jpg" alt="Parlante"><b class="dto">-15%</b></span><span class="card-cuerpo"><span class="card-nombre">Parlante Mesa</span><span class="precio">S/ 279 <s class="antes">S/ 328</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="audio" data-nombre="Audífonos Pro" data-precio="S/ 429" data-foto="img/audio-05.jpg" data-texto="Diadema grande para quien pasa horas con audio."><span class="card-foto"><img src="img/audio-05.jpg" alt="Audífonos profesionales"><b class="dto">-18%</b></span><span class="card-cuerpo"><span class="card-nombre">Audífonos Pro</span><span class="precio">S/ 429 <s class="antes">S/ 523</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="audio" data-nombre="Estuche Earbuds" data-precio="S/ 179" data-foto="img/audio-06.jpg" data-texto="Carga en el estuche y se guardan en un bolsillo."><span class="card-foto"><img src="img/audio-06.jpg" alt="Estuche de audífonos"><b class="dto">-21%</b></span><span class="card-cuerpo"><span class="card-nombre">Estuche Earbuds</span><span class="precio">S/ 179 <s class="antes">S/ 226</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+
+        <button class="card" type="button" data-cat="acc" data-nombre="Laptop de Trabajo" data-precio="S/ 3 290" data-foto="img/acc-01.jpg" data-texto="Pantalla abierta sobre el escritorio. Para estudio y tienda."><span class="card-foto"><img src="img/acc-01.jpg" alt="Laptop"><b class="dto">-8%</b></span><span class="card-cuerpo"><span class="card-nombre">Laptop de Trabajo</span><span class="precio">S/ 3 290 <s class="antes">S/ 3 575</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="acc" data-nombre="Tablet Nota" data-precio="S/ 1 590" data-foto="img/acc-02.jpg" data-texto="Para ver, anotar y mostrar el catálogo al cliente."><span class="card-foto"><img src="img/acc-02.jpg" alt="Tablet"><b class="dto">-11%</b></span><span class="card-cuerpo"><span class="card-nombre">Tablet Nota</span><span class="precio">S/ 1 590 <s class="antes">S/ 1 786</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="acc" data-nombre="Teclado Blanco" data-precio="S/ 149" data-foto="img/acc-03.jpg" data-texto="Teclas bajas para escribir junto al celular y la laptop."><span class="card-foto"><img src="img/acc-03.jpg" alt="Teclado"><b class="dto">-26%</b></span><span class="card-cuerpo"><span class="card-nombre">Teclado Blanco</span><span class="precio">S/ 149 <s class="antes">S/ 201</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="acc" data-nombre="Mouse Preciso" data-precio="S/ 79" data-foto="img/acc-04.jpg" data-texto="Mouse negro, simple, para el día de trabajo."><span class="card-foto"><img src="img/acc-04.jpg" alt="Mouse"><b class="dto">-33%</b></span><span class="card-cuerpo"><span class="card-nombre">Mouse Preciso</span><span class="precio">S/ 79 <s class="antes">S/ 118</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="acc" data-nombre="Cargador de Mesa" data-precio="S/ 69" data-foto="img/acc-05.jpg" data-texto="Cable y carga para dejar el celular listo en la noche."><span class="card-foto"><img src="img/acc-05.jpg" alt="Cargador"><b class="dto">-40%</b></span><span class="card-cuerpo"><span class="card-nombre">Cargador de Mesa</span><span class="precio">S/ 69 <s class="antes">S/ 115</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="acc" data-nombre="Drone Compacto" data-precio="S/ 1 890" data-foto="img/acc-06.jpg" data-texto="Para tomar la tienda y la calle desde arriba."><span class="card-foto"><img src="img/acc-06.jpg" alt="Drone"><b class="dto">-13%</b></span><span class="card-cuerpo"><span class="card-nombre">Drone Compacto</span><span class="precio">S/ 1 890 <s class="antes">S/ 2 172</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="acc" data-nombre="Consola de Sala" data-precio="S/ 2 150" data-foto="img/acc-08.jpg" data-texto="Para jugar en casa. Control en la mano y pantalla grande."><span class="card-foto"><img src="img/acc-08.jpg" alt="Consola de videojuegos"><b class="dto">-9%</b></span><span class="card-cuerpo"><span class="card-nombre">Consola de Sala</span><span class="precio">S/ 2 150 <s class="antes">S/ 2 362</s></span><span class="estrellas">★★★★★</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="acc" data-nombre="Visor" data-precio="S/ 980" data-foto="img/acc-09.jpg" data-texto="Visor para ver contenido de cerca, como en una sala propia."><span class="card-foto"><img src="img/acc-09.jpg" alt="Visor de realidad virtual"><b class="dto">-17%</b></span><span class="card-cuerpo"><span class="card-nombre">Visor</span><span class="precio">S/ 980 <s class="antes">S/ 1 180</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+        <button class="card" type="button" data-cat="acc" data-nombre="Batería Portátil" data-precio="S/ 99" data-foto="img/acc-10.jpg" data-texto="Carga el celular cuando estás fuera de la tienda."><span class="card-foto"><img src="img/acc-10.jpg" alt="Batería portátil"><b class="dto">-31%</b></span><span class="card-cuerpo"><span class="card-nombre">Batería Portátil</span><span class="precio">S/ 99 <s class="antes">S/ 143</s></span><span class="estrellas">★★★★☆</span><span class="meta">Lima · en tienda</span></span></button>
+      </div>
+      <p class="vacio" id="vacio" hidden>No hay piezas con esa búsqueda.</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <strong>mi tienda</strong>
+    Celulares, smartwatch, trípodes, estabilizadores y audio. Córdoba, Argentina.
+  </footer>
+
+  <dialog class="ficha" id="ficha">
+    <button class="ficha-cerrar" id="ficha-cerrar" type="button">Cerrar</button>
+    <img id="ficha-foto" alt="">
+    <div class="ficha-cuerpo">
+      <h3 id="ficha-titulo"></h3>
+      <p class="precio" id="ficha-precio"></p>
+      <p id="ficha-texto"></p>
+      <button class="ok" id="ficha-ok" type="button">Listo</button>
+    </div>
+  </dialog>
+  <script defer src="js/sitio.js?v=20261014"></script>
+</body>
+</html>
